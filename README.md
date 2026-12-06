@@ -1,9 +1,34 @@
-PYTHON GREETING FUNCTION
+# Python Greeting Function
 
-This is a repor where we stage files to build a program step by step profesionally in Github.
+This repository demonstrates building a Python program step by step. It currently contains a simple greeting function.
 
-You need python, setup an python env to run it.
+## Prerequisites
 
-Estructura
-/ main.py
-  README.md
+- Python 3
+- A Python virtual environment (recommended)
+
+## Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+On Windows, activate the environment with:
+
+```bash
+.venv\Scripts\activate
+```
+
+## Run
+
+```bash
+python main.py
+```
+
+## Project Structure
+
+```text
+main.py
+README.md
+```
